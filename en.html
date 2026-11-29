@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Polyhedra | Strategic Communication, Thought Leadership and Brand Journalism, Milan</title>
-<meta name="description" content="Polyhedra is a Milan-based strategic communication firm for companies in every sector, from fintech to biotech and longevity: content, thought leadership, brand journalism, LinkedIn positioning and corporate reputation.">
+<meta name="description" content="Polyhedra tells the stories of companies that get there first: fintech, AI, biotech, longevity and energy. Strategic communication, brand journalism, thought leadership, events and LinkedIn, from Milan.">
 <meta name="author" content="Sara Noggler">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.polyhedra.info/en.html">
@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://www.polyhedra.info/en.html">
 <link rel="alternate" hreflang="x-default" href="https://www.polyhedra.info/">
 <meta property="og:title" content="Polyhedra | Strategic Communication · Thought Leadership · Brand Journalism">
-<meta property="og:description" content="Polyhedra is a Milan-based strategic communication firm for companies in every sector, from fintech to biotech and longevity: content, thought leadership, brand journalism, LinkedIn positioning and corporate reputation.">
+<meta property="og:description" content="Polyhedra tells the stories of companies that get there first: fintech, AI, biotech, longevity and energy. Strategic communication, brand journalism, thought leadership, events and LinkedIn, from Milan.">
 <meta property="og:url" content="https://www.polyhedra.info/en.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
@@ -321,6 +321,12 @@ footer a:hover { color: var(--paper); }
 .pillar p { color: var(--muted); font-size: 16px; }
 .sector-lead { color: var(--muted); max-width: 720px; margin-top: 16px; }
 .sector-list { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; }
+.why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); margin-top: 40px; }
+.why div { padding: 28px 28px 28px 0; }
+.why div + div { padding-left: 28px; border-left: 1px solid var(--line); }
+.why h3 { font-size: 22px; margin-bottom: 8px; }
+.why p { color: var(--muted); font-size: 16px; }
+@media (max-width: 900px) { .why { grid-template-columns: 1fr; } .why div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); } }
 .sector-list li { list-style: none; border: 1px solid var(--line); border-radius: 999px; padding: 10px 18px; font-size: 16px; }
 .li-band { background: var(--dark); color: var(--paper); }
 .li-band .kicker { color: rgba(255,255,255,.6); }
@@ -409,7 +415,7 @@ footer a:hover { color: var(--paper); }
     <div>
       <p class="kicker">Strategic Communication · Thought Leadership · Brand Journalism</p>
       <h1>We build reputation. <mark>We give strength to ideas.</mark> We make companies recognisable.</h1>
-      <p>Strategic communication, content and reputation for companies in every sector, from Milan: fintech, technology, biotech, longevity, energy.</p>
+      <p>Strategic communication, content and events for companies bringing new ideas, from Milan: fintech, AI, biotech, longevity, energy.</p>
       <div class="hero-actions">
         <a href="#contact" class="btn">Let's talk about your project</a>
         <a href="#linkedin" class="btn btn-ghost">LinkedIn for companies</a>
@@ -458,16 +464,20 @@ footer a:hover { color: var(--paper); }
 
 <section id="sectors">
   <div class="wrap">
-    <p class="kicker">Sectors</p>
-    <h2>Every company has <em>an idea to make clear.</em></h2>
-    <p class="sector-lead">We come from digital finance. Today we work with companies that have complex subjects to explain to clients, investors, institutions and talent, such as Rebliss in longevity.</p>
+    <p class="kicker">Why Polyhedra</p>
+    <h2>We tell the stories of companies <em>that get there first.</em></h2>
+    <p class="sector-lead">We work with those who bring new ideas to markets that have yet to understand them. There, a good idea alone is not enough: clients, investors, institutions and talent need to grasp it.</p>
+    <div class="why">
+      <div><h3>A newsroom</h3><p>We write with a journalist's method. Sara curates the interviews of the NEXT column on Prima Pagina News.</p></div>
+      <div><h3>A stage</h3><p>We founded Future Blend, a platform on digital finance, and bring our clients' ideas into the rooms where decisions are made, up to the Italian Chamber of Deputies.</p></div>
+      <div><h3>A network</h3><p>Institutions, investors, media and think tanks. Sara is vice president of Sandwich Club and a LinkedIn Top Voice on digital finance.</p></div>
+    </div>
     <ul class="sector-list">
       <li>Fintech and financial services</li>
-      <li>Technology and AI</li>
+      <li>Artificial intelligence</li>
       <li>Biotech and life sciences</li>
-      <li>Longevity and wellbeing</li>
+      <li>Longevity, with Rebliss</li>
       <li>Energy and transition</li>
-      <li>Industry and B2B services</li>
     </ul>
   </div>
 </section>
