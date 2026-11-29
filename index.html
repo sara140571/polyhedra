@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Polyhedra | Comunicazione Strategica, Reputazione e LinkedIn</title>
-<meta name="description" content="Polyhedra affianca aziende e organizzazioni nella comunicazione strategica, nel posizionamento LinkedIn, nella reputazione aziendale e nelle relazioni istituzionali.">
+<title>Polyhedra | Comunicazione Strategica, Thought Leadership e Brand Journalism</title>
+<meta name="description" content="Polyhedra affianca imprese di ogni settore, dal fintech al biotech e alla longevity, nella comunicazione strategica, nei contenuti, nella thought leadership, nel brand journalism e su LinkedIn.">
 <meta name="author" content="Sara Noggler">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.polyhedra.info/">
@@ -12,8 +12,8 @@
 <link rel="alternate" hreflang="en" href="https://www.polyhedra.info/en.html">
 <link rel="alternate" hreflang="x-default" href="https://www.polyhedra.info/">
 
-<meta property="og:title" content="Polyhedra | Strategic Communication · Reputation · LinkedIn Positioning">
-<meta property="og:description" content="Polyhedra affianca aziende e organizzazioni nella comunicazione strategica, nel posizionamento LinkedIn, nella reputazione aziendale e nelle relazioni istituzionali.">
+<meta property="og:title" content="Polyhedra | Strategic Communication · Thought Leadership · Brand Journalism">
+<meta property="og:description" content="Polyhedra affianca imprese di ogni settore, dal fintech al biotech e alla longevity, nella comunicazione strategica, nei contenuti, nella thought leadership, nel brand journalism e su LinkedIn.">
 <meta property="og:url" content="https://www.polyhedra.info/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
@@ -67,6 +67,8 @@
     "Corporate storytelling",
     "Thought leadership",
     "Content strategy",
+    "Brand journalism",
+    "Executive profiling",
     "Comunicazione B2B",
     "Public affairs",
     "Relazioni istituzionali",
@@ -77,7 +79,11 @@
     "Blockchain",
     "Intelligenza artificiale",
     "Energia",
-    "Transizione industriale"
+    "Transizione industriale",
+    "Biotech",
+    "Scienze della vita",
+    "Longevity",
+    "Benessere"
    ],
    "sameAs": [
     "https://www.linkedin.com/company/polyhedra",
@@ -136,8 +142,8 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Content Strategy & Thought Leadership",
-       "description": "Contenuti editoriali, approfondimenti, interventi e progetti di comunicazione.",
+       "name": "Content, Thought Leadership & Brand Journalism",
+       "description": "Brand journalism, contenuti editoriali, interviste, rubriche, newsletter e thought leadership per il management, per imprese di ogni settore.",
        "areaServed": [
         "Milano",
         "Roma",
@@ -242,7 +248,7 @@ nav ul a:hover { color: var(--ink); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-photo { position: relative; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
-@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { max-width: 200px; } }
+@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { width: 72px; height: 72px; } }
 .hero-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* numbers */
@@ -309,8 +315,8 @@ nav ul a:hover { color: var(--ink); }
 
 /* fondatrice */
 #servizi, .faq { background: var(--soft); }
-.founder-grid { display: grid; grid-template-columns: 260px 1fr; gap: 56px; align-items: center; }
-.founder-grid img { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(1); }
+.founder-grid { display: grid; grid-template-columns: 96px 1fr; gap: 32px; align-items: start; }
+.founder-grid img { width: 96px; height: 96px; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(1); border-radius: 50%; }
 .founder p { font-size: 18px; color: var(--muted); margin-bottom: 18px; max-width: 560px; }
 .founder .team-note { color: var(--ink); border-left: 4px solid var(--accent); padding-left: 18px; }
 .founder a.link { font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 3px solid var(--accent); }
@@ -369,6 +375,9 @@ footer a:hover { color: var(--paper); }
 .pillar h3 { font-size: 24px; margin-bottom: 10px; }
 .pillar h3 a { text-decoration: none; border-bottom: 3px solid var(--accent); }
 .pillar p { color: var(--muted); font-size: 16px; }
+.sector-lead { color: var(--muted); max-width: 720px; margin-top: 16px; }
+.sector-list { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; }
+.sector-list li { list-style: none; border: 1px solid var(--line); border-radius: 999px; padding: 10px 18px; font-size: 16px; }
 .li-band { background: var(--dark); color: var(--paper); }
 .li-band .kicker { color: rgba(255,255,255,.6); }
 .li-band h2 { color: var(--paper); }
@@ -403,7 +412,7 @@ footer a:hover { color: var(--paper); }
   .wrap, nav { padding-left: 20px; padding-right: 20px; }
   nav ul { display: none; }
   .hero { padding: 40px 0 56px; }
-  .hero-grid, .events-head, .services-grid, .founder-grid, .place-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-grid, .events-head, .services-grid, .place-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
   .facts .wrap { grid-template-columns: 1fr 1fr; }
   .fact:nth-child(3) { border-left: 0; padding-left: 0; }
   .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -439,12 +448,12 @@ footer a:hover { color: var(--paper); }
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker">Strategic Communication · Reputation · LinkedIn Positioning</p>
+      <p class="kicker">Strategic Communication · Thought Leadership · Brand Journalism</p>
       <h1>Costruiamo reputazione. <mark>Diamo forza alle idee.</mark> Rendiamo riconoscibili le imprese.</h1>
-      <p>Comunicazione strategica, reputazione e LinkedIn per aziende e organizzazioni.</p>
+      <p>Comunicazione strategica, contenuti e reputazione per imprese di ogni settore: fintech, tecnologia, biotech, longevity, energia.</p>
       <div class="hero-actions">
         <a href="#contatti" class="btn">Parliamo del tuo progetto</a>
-        <a href="linkedin-aziende.html" class="btn btn-ghost">LinkedIn per aziende</a>
+        <a href="servizi.html" class="btn btn-ghost">I nostri servizi</a>
       </div>
     </div>
     <figure class="hero-photo">
@@ -480,11 +489,27 @@ footer a:hover { color: var(--paper); }
     <p class="kicker">Cosa facciamo</p>
     <h2>La reputazione è <em>un asset strategico.</em></h2>
     <div class="pillars">
-      <div class="pillar"><h3><a href="linkedin-aziende.html">LinkedIn Positioning</a></h3><p>Strategia e gestione LinkedIn per aziende, founder e manager.</p></div>
       <div class="pillar"><h3><a href="servizi.html#strategic-communication">Strategic Communication</a></h3><p>Posizionamento, messaggi chiave e piani di comunicazione.</p></div>
+      <div class="pillar"><h3><a href="servizi.html#thought-leadership">Content, Thought Leadership &amp; Brand Journalism</a></h3><p>Interviste, analisi, rubriche e storie d'impresa scritte con il metodo del giornalismo.</p></div>
+      <div class="pillar"><h3><a href="linkedin-aziende.html">LinkedIn Positioning</a></h3><p>Strategia e gestione LinkedIn per aziende, founder e manager.</p></div>
       <div class="pillar"><h3><a href="servizi.html#public-affairs">Corporate Reputation &amp; Public Affairs</a></h3><p>Relazioni con istituzioni e interlocutori economici, eventi istituzionali.</p></div>
-      <div class="pillar"><h3><a href="servizi.html#thought-leadership">Content Strategy &amp; Thought Leadership</a></h3><p>Idee e competenze trasformate in contenuti e interventi.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="settori">
+  <div class="wrap">
+    <p class="kicker">Settori</p>
+    <h2>Ogni impresa ha <em>un'idea da far capire.</em></h2>
+    <p class="sector-lead">Veniamo dalla finanza digitale. Oggi lavoriamo con imprese che hanno temi complessi da rendere chiari a clienti, investitori, istituzioni e talenti.</p>
+    <ul class="sector-list">
+      <li>Fintech e servizi finanziari</li>
+      <li>Tecnologia e intelligenza artificiale</li>
+      <li>Biotech e scienze della vita</li>
+      <li>Longevity e benessere</li>
+      <li>Energia e transizione</li>
+      <li>Industria e servizi B2B</li>
+    </ul>
   </div>
 </section>
 
@@ -561,7 +586,7 @@ footer a:hover { color: var(--paper); }
           <option>LinkedIn Positioning</option>
           <option>Strategic Communication</option>
           <option>Corporate Reputation &amp; Public Affairs</option>
-          <option>Content Strategy &amp; Thought Leadership</option>
+          <option>Content, Thought Leadership &amp; Brand Journalism</option>
           <option>Evento istituzionale</option>
           <option>Non lo so ancora</option>
         </select>

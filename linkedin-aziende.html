@@ -236,7 +236,7 @@ nav ul a:hover { color: var(--ink); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-photo { position: relative; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
-@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { max-width: 200px; } }
+@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { width: 72px; height: 72px; } }
 .hero-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* numbers */
@@ -303,8 +303,8 @@ nav ul a:hover { color: var(--ink); }
 
 /* fondatrice */
 #servizi, .faq { background: var(--soft); }
-.founder-grid { display: grid; grid-template-columns: 260px 1fr; gap: 56px; align-items: center; }
-.founder-grid img { width: 100%; height: auto; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(1); }
+.founder-grid { display: grid; grid-template-columns: 96px 1fr; gap: 32px; align-items: start; }
+.founder-grid img { width: 96px; height: 96px; aspect-ratio: 1/1; object-fit: cover; filter: grayscale(1); border-radius: 50%; }
 .founder p { font-size: 18px; color: var(--muted); margin-bottom: 18px; max-width: 560px; }
 .founder .team-note { color: var(--ink); border-left: 4px solid var(--accent); padding-left: 18px; }
 .founder a.link { font-size: 14px; font-weight: 600; text-decoration: none; border-bottom: 3px solid var(--accent); }
@@ -397,7 +397,7 @@ footer a:hover { color: var(--paper); }
   .wrap, nav { padding-left: 20px; padding-right: 20px; }
   nav ul { display: none; }
   .hero { padding: 40px 0 56px; }
-  .hero-grid, .events-head, .services-grid, .founder-grid, .place-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
+  .hero-grid, .events-head, .services-grid, .place-grid, .contact-grid { grid-template-columns: 1fr; gap: 36px; }
   .facts .wrap { grid-template-columns: 1fr 1fr; }
   .fact:nth-child(3) { border-left: 0; padding-left: 0; }
   .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -482,8 +482,7 @@ footer a:hover { color: var(--paper); }
       </div>
     </div>
     <figure class="hero-photo">
-      <img src="team-sara.jpg" alt="Sara Noggler, fondatrice di Polyhedra e LinkedIn Top Voice" width="600" height="600" style="aspect-ratio:1/1;filter:grayscale(1)">
-      <figcaption>Sara Noggler, fondatrice di Polyhedra, LinkedIn Top Voice sulla finanza digitale.</figcaption>
+      <img src="foto-relatori.jpg" alt="Relatori a un incontro organizzato da Polyhedra" width="649" height="986">
     </figure>
   </div>
 </section>
@@ -573,7 +572,7 @@ footer a:hover { color: var(--paper); }
           <option selected>LinkedIn Positioning</option>
           <option>Strategic Communication</option>
           <option>Corporate Reputation &amp; Public Affairs</option>
-          <option>Content Strategy &amp; Thought Leadership</option>
+          <option>Content, Thought Leadership &amp; Brand Journalism</option>
           <option>Evento istituzionale</option>
           <option>Non lo so ancora</option>
         </select>
