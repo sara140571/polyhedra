@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Strategic Communication Agency in Italy and Europe | Polyhedra</title>
-<meta name="description" content="Strategic communication agency for companies that innovate, across Italy and Europe: fintech, AI, biotech, longevity. Brand journalism, thought leadership, events and LinkedIn.">
+<title>Strategic Communication and Institutional Relations, Milan | Polyhedra</title>
+<meta name="description" content="Strategic communication, institutional relations and LinkedIn for companies that innovate: fintech, AI, biotech, longevity, energy. Milan.">
 <meta name="author" content="Sara Noggler">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.polyhedra.info/en.html">
@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://www.polyhedra.info/en.html">
 <link rel="alternate" hreflang="x-default" href="https://www.polyhedra.info/">
 <meta property="og:title" content="Strategic Communication Agency in Italy and Europe | Polyhedra">
-<meta property="og:description" content="Strategic communication agency for companies that innovate, across Italy and Europe: fintech, AI, biotech, longevity. Brand journalism, thought leadership, events and LinkedIn.">
+<meta property="og:description" content="Strategic communication, institutional relations and LinkedIn for companies that innovate: fintech, AI, biotech, longevity, energy. Milan.">
 <meta property="og:url" content="https://www.polyhedra.info/en.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_GB">
@@ -188,7 +188,7 @@ nav ul a:hover { color: var(--ink); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-photo { position: relative; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
-@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { width: 72px; height: 72px; } }
+@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid { grid-template-columns: 1fr; gap: 20px; } .founder-grid img { width: 72px; height: 72px; } }
 .hero-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* numbers */
@@ -309,6 +309,8 @@ form button:hover { background: #dcbc4f; }
 footer { background: var(--dark); color: rgba(245,242,236,.55); font-size: 14px; border-top: 1px solid rgba(255,255,255,.1); }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 28px 32px; }
 footer a { text-decoration: none; margin-left: 20px; }
+footer span { display: flex; flex-wrap: wrap; gap: 8px 0; }
+@media (max-width: 600px) { footer a { margin-left: 0; margin-right: 18px; } }
 footer a:hover { color: var(--paper); }
 
 
@@ -319,6 +321,10 @@ footer a:hover { color: var(--paper); }
 .pillar h3 { font-size: 24px; margin-bottom: 10px; }
 .pillar h3 a { text-decoration: none; border-bottom: 3px solid var(--accent); }
 .pillar p { color: var(--muted); font-size: 16px; }
+.moments { list-style: none; counter-reset: m; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin: 36px 0 28px; padding: 0; border-top: 1px solid var(--line); }
+.moments li { counter-increment: m; padding: 20px 0 20px 56px; border-bottom: 1px solid var(--line); position: relative; font-size: 18px; }
+.moments li::before { content: counter(m, decimal-leading-zero); position: absolute; left: 0; top: 20px; font-weight: 700; color: var(--accent); }
+@media (max-width: 900px) { .moments { grid-template-columns: 1fr; } }
 .sector-lead { color: var(--muted); max-width: 720px; margin-top: 16px; }
 .sector-list { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; }
 .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); margin-top: 40px; }
@@ -413,7 +419,7 @@ footer a:hover { color: var(--paper); }
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker">Strategic Communication · Thought Leadership · Brand Journalism</p>
+      <p class="kicker">Strategic Communication &amp; Institutional Relations</p>
       <h1>We build reputation. <mark>We give strength to ideas.</mark> We make companies recognisable.</h1>
       <p>Strategic communication, content and events for companies bringing new ideas, across Italy and Europe: fintech, AI, biotech, longevity, energy.</p>
       <div class="hero-actions">
@@ -453,10 +459,10 @@ footer a:hover { color: var(--paper); }
     <p class="kicker">What we do</p>
     <h2>Reputation is <em>a strategic asset.</em></h2>
     <div class="pillars">
-      <div class="pillar"><h3>Strategic Communication</h3><p>Positioning, key messages and communication plans tied to business goals.</p></div>
-      <div class="pillar"><h3>Content, Thought Leadership &amp; Brand Journalism</h3><p>Interviews, analysis, columns and company stories written with a journalist's method.</p></div>
-      <div class="pillar"><h3>LinkedIn Strategy &amp; Management</h3><p>Strategy and ongoing management of profiles and company pages for CEOs, founders and companies.</p></div>
-      <div class="pillar"><h3>Corporate Reputation &amp; Public Affairs</h3><p>Relationships with institutions and economic stakeholders, meetings and events.</p></div>
+      <div class="pillar"><h3>Strategic Communication</h3><p>Strategy, positioning and reputation, with brand journalism to tell the company's story.</p></div>
+      <div class="pillar"><h3>LinkedIn &amp; Executive Positioning</h3><p>An authoritative presence for CEOs, founders and company pages, from content to campaigns.</p></div>
+      <div class="pillar"><h3>Institutional Relations</h3><p>Relationships with institutions, associations and stakeholders, including for companies entering Italy.</p></div>
+      <div class="pillar"><h3>Events &amp; Strategic Projects</h3><p>Forums, round tables, private dinners, reports and video podcasts.</p></div>
     </div>
   </div>
 </section>
@@ -478,6 +484,21 @@ footer a:hover { color: var(--paper); }
       <li>Longevity and wellbeing</li>
       <li>Energy and transition</li>
     </ul>
+  </div>
+</section>
+
+<section id="when">
+  <div class="wrap">
+    <p class="kicker">When we step in</p>
+    <h2>When a company changes, <em>its story changes too.</em></h2>
+    <ol class="moments">
+      <li>When it introduces a new technology or business model.</li>
+      <li>When it enters a new market, including coming to Italy from abroad.</li>
+      <li>When leadership changes.</li>
+      <li>When its reputation needs strengthening.</li>
+      <li>When CEOs and managers need to become recognised voices in their sector.</li>
+      <li>When new institutional and industrial relationships are needed.</li>
+    </ol>
   </div>
 </section>
 
@@ -576,11 +597,10 @@ footer a:hover { color: var(--paper); }
       <label>What do you need
         <select name="Service">
           <option value="" selected disabled></option>
-          <option>LinkedIn Strategy &amp; Management</option>
           <option>Strategic Communication</option>
-          <option>Corporate Reputation &amp; Public Affairs</option>
-          <option>Content, Thought Leadership &amp; Brand Journalism</option>
-          <option>Event or video podcast</option>
+          <option>LinkedIn &amp; Executive Positioning</option>
+          <option>Institutional Relations</option>
+          <option>Events &amp; Strategic Projects</option>
           <option>Not sure yet</option>
         </select>
       </label>

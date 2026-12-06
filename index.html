@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agenzia di Comunicazione Strategica in Italia | Polyhedra</title>
-<meta name="description" content="Agenzia di comunicazione strategica per imprese che innovano, in Italia e in Europa: fintech, AI, biotech, longevity. Brand journalism, thought leadership, eventi e LinkedIn.">
+<title>Comunicazione Strategica e Relazioni Istituzionali | Polyhedra Milano</title>
+<meta name="description" content="Comunicazione strategica, relazioni istituzionali e LinkedIn per imprese che innovano: fintech, AI, biotech, longevity, energia. Agenzia a Milano.">
 <meta name="author" content="Sara Noggler">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="https://www.polyhedra.info/">
@@ -12,15 +12,15 @@
 <link rel="alternate" hreflang="en" href="https://www.polyhedra.info/en.html">
 <link rel="alternate" hreflang="x-default" href="https://www.polyhedra.info/">
 
-<meta property="og:title" content="Agenzia di Comunicazione Strategica in Italia | Polyhedra">
-<meta property="og:description" content="Agenzia di comunicazione strategica per imprese che innovano, in Italia e in Europa: fintech, AI, biotech, longevity. Brand journalism, thought leadership, eventi e LinkedIn.">
+<meta property="og:title" content="Polyhedra | Strategic Communication &amp; Institutional Relations">
+<meta property="og:description" content="Comunicazione strategica, relazioni istituzionali e LinkedIn per imprese che innovano: fintech, AI, biotech, longevity, energia. Agenzia a Milano.">
 <meta property="og:url" content="https://www.polyhedra.info/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="it_IT">
 <meta property="og:image" content="https://www.polyhedra.info/team-sara.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Agenzia di Comunicazione Strategica in Italia | Polyhedra">
-<meta name="twitter:description" content="Agenzia di comunicazione strategica per imprese che innovano, in Italia e in Europa: fintech, AI, biotech, longevity. Brand journalism, thought leadership, eventi e LinkedIn.">
+<meta name="twitter:title" content="Polyhedra | Strategic Communication &amp; Institutional Relations">
+<meta name="twitter:description" content="Comunicazione strategica, relazioni istituzionali e LinkedIn per imprese che innovano: fintech, AI, biotech, longevity, energia. Agenzia a Milano.">
 <meta name="twitter:image" content="https://www.polyhedra.info/team-sara.jpg">
 
 <script type="application/ld+json">
@@ -68,6 +68,8 @@
     "Thought leadership",
     "Content strategy",
     "Brand journalism",
+    "Relazioni istituzionali",
+    "LinkedIn Ads",
     "Executive profiling",
     "Comunicazione B2B",
     "Public affairs",
@@ -104,7 +106,7 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "LinkedIn Strategy & Management: strategia e gestione LinkedIn per aziende, CEO e founder",
+       "name": "LinkedIn & Executive Positioning: strategia LinkedIn, contenuti e LinkedIn Ads per aziende, CEO e founder",
        "description": "Strategia editoriale, contenuti per pagine aziendali, thought leadership per founder e management, coordinamento editoriale e monitoraggio dei risultati.",
        "url": "https://www.polyhedra.info/linkedin-aziende.html",
        "areaServed": [
@@ -144,8 +146,8 @@
       "@type": "Offer",
       "itemOffered": {
        "@type": "Service",
-       "name": "Content, Thought Leadership & Brand Journalism",
-       "description": "Brand journalism, contenuti editoriali, interviste, rubriche, newsletter e thought leadership per il management delle imprese che innovano.",
+       "name": "Institutional Relations",
+       "description": "Relazioni istituzionali, stakeholder engagement, rapporti con associazioni e supporto all'ingresso di imprese internazionali in Italia.",
        "areaServed": [
         "Milano",
         "Roma",
@@ -250,7 +252,7 @@ nav ul a:hover { color: var(--ink); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-photo { position: relative; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
-@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { width: 72px; height: 72px; } }
+@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid { grid-template-columns: 1fr; gap: 20px; } .founder-grid img { width: 72px; height: 72px; } }
 .hero-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* numbers */
@@ -371,6 +373,8 @@ form button:hover { background: #dcbc4f; }
 footer { background: var(--dark); color: rgba(245,242,236,.55); font-size: 14px; border-top: 1px solid rgba(255,255,255,.1); }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 28px 32px; }
 footer a { text-decoration: none; margin-left: 20px; }
+footer span { display: flex; flex-wrap: wrap; gap: 8px 0; }
+@media (max-width: 600px) { footer a { margin-left: 0; margin-right: 18px; } }
 footer a:hover { color: var(--paper); }
 
 
@@ -381,6 +385,10 @@ footer a:hover { color: var(--paper); }
 .pillar h3 { font-size: 24px; margin-bottom: 10px; }
 .pillar h3 a { text-decoration: none; border-bottom: 3px solid var(--accent); }
 .pillar p { color: var(--muted); font-size: 16px; }
+.moments { list-style: none; counter-reset: m; display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; margin: 36px 0 28px; padding: 0; border-top: 1px solid var(--line); }
+.moments li { counter-increment: m; padding: 20px 0 20px 56px; border-bottom: 1px solid var(--line); position: relative; font-size: 18px; }
+.moments li::before { content: counter(m, decimal-leading-zero); position: absolute; left: 0; top: 20px; font-weight: 700; color: var(--accent); }
+@media (max-width: 900px) { .moments { grid-template-columns: 1fr; } }
 .sector-lead { color: var(--muted); max-width: 720px; margin-top: 16px; }
 .sector-list { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 0; padding: 0; }
 .why { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 1px solid var(--line); margin-top: 40px; }
@@ -460,9 +468,9 @@ footer a:hover { color: var(--paper); }
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="kicker">Strategic Communication · Thought Leadership · Brand Journalism</p>
+      <p class="kicker">Strategic Communication &amp; Institutional Relations</p>
       <h1>Costruiamo reputazione. <mark>Diamo forza alle idee.</mark> Rendiamo riconoscibili le imprese.</h1>
-      <p>Comunicazione strategica, contenuti ed eventi per le imprese che portano idee nuove: fintech, intelligenza artificiale, biotech, longevity, energia.</p>
+      <p>Comunicazione strategica, relazioni istituzionali e LinkedIn per le imprese che portano idee nuove: fintech, intelligenza artificiale, biotech, longevity, energia.</p>
       <div class="hero-actions">
         <a href="#contatti" class="btn">Parliamo del tuo progetto</a>
         <a href="servizi.html" class="btn btn-ghost">I nostri servizi</a>
@@ -500,10 +508,10 @@ footer a:hover { color: var(--paper); }
     <p class="kicker">Cosa facciamo</p>
     <h2>La reputazione è <em>un asset strategico.</em></h2>
     <div class="pillars">
-      <div class="pillar"><h3><a href="servizi.html#strategic-communication">Strategic Communication</a></h3><p>Posizionamento, messaggi chiave e piani di comunicazione.</p></div>
-      <div class="pillar"><h3><a href="servizi.html#thought-leadership">Content, Thought Leadership &amp; Brand Journalism</a></h3><p>Interviste, analisi, rubriche e storie d'impresa scritte con il metodo del giornalismo.</p></div>
-      <div class="pillar"><h3><a href="linkedin-aziende.html">LinkedIn Strategy &amp; Management</a></h3><p>Strategia e gestione continuativa di profili e pagine aziendali per CEO, founder e imprese.</p></div>
-      <div class="pillar"><h3><a href="servizi.html#public-affairs">Corporate Reputation &amp; Public Affairs</a></h3><p>Relazioni con istituzioni e interlocutori economici, incontri ed eventi.</p></div>
+      <div class="pillar"><h3><a href="servizi.html#strategic-communication">Strategic Communication</a></h3><p>Strategia, posizionamento e reputazione, con il brand journalism per raccontare l'impresa.</p></div>
+      <div class="pillar"><h3><a href="linkedin-aziende.html">LinkedIn &amp; Executive Positioning</a></h3><p>Presenza autorevole per CEO, founder e pagine aziendali, dai contenuti alle campagne.</p></div>
+      <div class="pillar"><h3><a href="servizi.html#public-affairs">Institutional Relations</a></h3><p>Relazioni con istituzioni, associazioni e stakeholder, anche per chi entra in Italia.</p></div>
+      <div class="pillar"><h3><a href="servizi.html#eventi">Events &amp; Strategic Projects</a></h3><p>Forum, tavole rotonde, cene private, report e video podcast.</p></div>
     </div>
   </div>
 </section>
@@ -525,6 +533,22 @@ footer a:hover { color: var(--paper); }
       <li>Longevity e benessere</li>
       <li>Energia e transizione</li>
     </ul>
+  </div>
+</section>
+
+<section id="quando">
+  <div class="wrap">
+    <p class="kicker">Quando interveniamo</p>
+    <h2>Quando un'impresa cambia, <em>cambia anche il suo racconto.</em></h2>
+    <ol class="moments">
+      <li>Quando introduce una nuova tecnologia o un nuovo modello di business.</li>
+      <li>Quando entra in un nuovo mercato, anche arrivando in Italia dall'estero.</li>
+      <li>Quando cambia la leadership.</li>
+      <li>Quando la reputazione va rafforzata.</li>
+      <li>Quando CEO e manager devono diventare voci riconoscibili del settore.</li>
+      <li>Quando servono nuove relazioni istituzionali e industriali.</li>
+    </ol>
+    <p class="sector-lead">Ogni progetto parte dagli obiettivi e diventa una strategia di comunicazione concreta.</p>
   </div>
 </section>
 
@@ -566,7 +590,8 @@ footer a:hover { color: var(--paper); }
     <div class="founder">
       <p class="kicker">Chi siamo</p>
       <h2>Sara Noggler <em>e la sua rete.</em></h2>
-      <p>Fondatrice di Polyhedra, LinkedIn Top Voice sulla finanza digitale, speaker a TEDx Pescara. Con lei lavora una rete di professionisti tra strategia, contenuti, media ed eventi.</p>
+      <p>Polyhedra nasce dall'esperienza di Sara Noggler tra impresa, istituzioni e comunicazione. Dopo quindici anni in Siemens e in Arval, dove è diventata responsabile dei grandi clienti, è stata direttrice generale di ACMI e consulente di public affairs per San Marino Innovation. Dal 2018 affianca con Polyhedra imprese e leader in mercati che cambiano.</p>
+      <p>Oggi è LinkedIn Top Voice sulla finanza digitale, vicepresidente del Sandwich Club, fondatrice di Future Blend e speaker a TEDx Pescara. Con lei lavora una rete di professionisti tra strategia, contenuti, media ed eventi, attivata in base agli obiettivi di ogni progetto.</p>
       <a class="link" href="chi-siamo.html">Chi siamo</a>
     </div>
   </div>
@@ -577,7 +602,8 @@ footer a:hover { color: var(--paper); }
   <div class="wrap contact-grid">
     <div>
       <p class="kicker">Contatti</p>
-      <h2>Le idee hanno bisogno <em>di una direzione.</em></h2>
+      <h2>Ogni trasformazione ha bisogno <em>di una direzione.</em></h2>
+      <p style="color:var(--muted);margin-bottom:28px;max-width:520px">Se la tua impresa sta affrontando una nuova fase di crescita, un cambiamento o una sfida di posizionamento, parliamone.</p>
       <dl>
         <dt>Email</dt><dd><a href="mailto:info@polyhedra.info">info@polyhedra.info</a></dd>
         <dt>Sede</dt><dd>Via Emilio Visconti Venosta 3, 20122 Milano</dd>
@@ -598,11 +624,10 @@ footer a:hover { color: var(--paper); }
       <label>Di cosa hai bisogno
         <select name="Servizio">
           <option value="" selected disabled></option>
-          <option>LinkedIn Strategy &amp; Management</option>
           <option>Strategic Communication</option>
-          <option>Corporate Reputation &amp; Public Affairs</option>
-          <option>Content, Thought Leadership &amp; Brand Journalism</option>
-          <option>Evento o video podcast</option>
+          <option>LinkedIn &amp; Executive Positioning</option>
+          <option>Institutional Relations</option>
+          <option>Events &amp; Strategic Projects</option>
           <option>Non lo so ancora</option>
         </select>
       </label>

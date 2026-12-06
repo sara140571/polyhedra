@@ -161,7 +161,7 @@ nav ul a:hover { color: var(--ink); }
 .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
 .hero-photo { position: relative; }
 .hero-photo img { width: 100%; height: auto; aspect-ratio: 4/5; object-fit: cover; }
-@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid img { width: 72px; height: 72px; } }
+@media (max-width: 900px) { .hero-photo img { aspect-ratio: 4/3; } .founder-grid { grid-template-columns: 1fr; gap: 20px; } .founder-grid img { width: 72px; height: 72px; } }
 .hero-photo figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* numbers */
@@ -282,6 +282,8 @@ form button:hover { background: #dcbc4f; }
 footer { background: var(--dark); color: rgba(245,242,236,.55); font-size: 14px; border-top: 1px solid rgba(255,255,255,.1); }
 footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 28px 32px; }
 footer a { text-decoration: none; margin-left: 20px; }
+footer span { display: flex; flex-wrap: wrap; gap: 8px 0; }
+@media (max-width: 600px) { footer a { margin-left: 0; margin-right: 18px; } }
 footer a:hover { color: var(--paper); }
 
 
@@ -467,11 +469,10 @@ footer a:hover { color: var(--paper); }
       <label>Di cosa hai bisogno
         <select name="Servizio">
           <option value="" selected disabled></option>
-          <option>LinkedIn Strategy &amp; Management</option>
           <option>Strategic Communication</option>
-          <option>Corporate Reputation &amp; Public Affairs</option>
-          <option>Content, Thought Leadership &amp; Brand Journalism</option>
-          <option>Evento o video podcast</option>
+          <option>LinkedIn &amp; Executive Positioning</option>
+          <option>Institutional Relations</option>
+          <option>Events &amp; Strategic Projects</option>
           <option>Non lo so ancora</option>
         </select>
       </label>
