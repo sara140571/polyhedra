@@ -462,6 +462,28 @@ footer a:hover { color: var(--paper); }
 .why h3 { font-size: 22px; margin-bottom: 8px; }
 .why p { color: var(--muted); font-size: 16px; }
 @media (max-width: 900px) { .why { grid-template-columns: 1fr; } .why div + div { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); } }
+
+/* logos */
+.logos { padding: 56px 0; }
+.logos p { text-align: center; font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+/* griglia servizi */
+.svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); border-top: 1px solid var(--line); margin-top: 40px; }
+.svc { padding: 28px 24px 28px 0; border-bottom: 1px solid var(--line); }
+.svc + .svc { padding-left: 24px; border-left: 1px solid var(--line); }
+.svc:nth-child(4n+1) { padding-left: 0; border-left: 0; }
+.svc b { display: inline-block; background: var(--accent); font-size: 12px; font-weight: 700; padding: 2px 8px; margin-bottom: 14px; }
+.svc h3 { font-size: 19px; margin-bottom: 8px; }
+.svc p { font-size: 15px; color: var(--muted); }
+@media (max-width: 900px) { .svc-grid { grid-template-columns: 1fr 1fr; } .svc, .svc + .svc { padding: 24px 18px 24px 0; border-left: 0; } .svc:nth-child(2n) { padding-left: 18px; border-left: 1px solid var(--line); } }
+@media (max-width: 560px) { .svc-grid { grid-template-columns: 1fr; } .svc:nth-child(2n) { padding-left: 0; border-left: 0; } }
+/* guida */
+.guide { background: var(--dark); color: var(--paper); }
+.guide .kicker { color: rgba(255,255,255,.6); }
+.guide h2 { color: var(--paper); }
+.guide-grid { display: grid; grid-template-columns: 1.3fr .7fr; gap: 56px; align-items: end; }
+.guide p { font-size: 18px; color: rgba(255,255,255,.75); max-width: 580px; }
+.guide .soon { display: inline-block; background: var(--accent); color: var(--ink); font-size: 12px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; padding: 4px 10px; margin-bottom: 18px; }
+@media (max-width: 900px) { .guide-grid { grid-template-columns: 1fr; gap: 28px; } }
 </style>
 </head>
 <body>
@@ -499,6 +521,27 @@ footer a:hover { color: var(--paper); }
   </div>
 </section>
 
+<section class="logos" aria-label="Clienti">
+  <div class="wrap">
+    <p>Clienti e partner dei nostri eventi</p>
+    <div class="logo-row">
+      <img src="logo-bancomat.png" alt="BANCOMAT" loading="lazy">
+      <img src="logo-franklin-templeton.png" alt="Franklin Templeton" loading="lazy">
+      <img src="logo-amundi.png" alt="Amundi" loading="lazy" style="height:34px">
+      <img src="logo-gemini.png" alt="Gemini" loading="lazy">
+      <img src="logo-wirex.png" alt="Wirex" loading="lazy">
+      <img src="logo-hercle.png" alt="Hercle" loading="lazy">
+      <img src="logo-algorand.png" alt="Algorand" loading="lazy">
+      <img src="logo-sandwich-club.png" alt="Sandwich Club" loading="lazy" style="height:44px">
+      <img src="logo-assofintech.png" alt="Assofintech" loading="lazy">
+      <img src="logo-iia.png" alt="Italian Insurtech Association" loading="lazy" style="height:34px">
+      <span class="fb">FUTURE BLEND</span>
+      <img src="logo-la-mia-finanza.png" alt="La Mia Finanza" loading="lazy">
+      <img src="logo-rebliss.png" alt="Rebliss" loading="lazy">
+    </div>
+  </div>
+</section>
+
 <section class="soft">
   <div class="wrap">
     <p class="kicker">Perché LinkedIn</p>
@@ -518,6 +561,24 @@ footer a:hover { color: var(--paper); }
       <div><h3>LinkedIn per le aziende</h3><p>Gestione della pagina aziendale con una linea editoriale riconoscibile: visione, competenze, persone e risultati raccontati con continuità per clienti, partner e talenti.</p></div>
       <div><h3>LinkedIn per CEO e founder</h3><p>Consulenza e gestione del profilo personale di chi guida l'impresa. Scriviamo nella sua voce, partendo da interviste e idee, e costruiamo autorevolezza nel settore.</p></div>
       <div><h3>Consulenza per team interni</h3><p>Strategia, piano editoriale e formazione per le aziende che pubblicano in autonomia e vogliono una direzione chiara.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="servizi-li">
+  <div class="wrap">
+    <p class="kicker">I servizi</p>
+    <h2>Tutto quello che serve <em>per contare su LinkedIn.</em></h2>
+    <p class="lead">Lavoriamo con aziende di ogni settore: finanza e fintech, tecnologia e intelligenza artificiale, biotech, longevity, energia, servizi professionali.</p>
+    <div class="svc-grid">
+      <div class="svc"><b>01</b><h3>Consulenza e strategia</h3><p>Analisi del posizionamento, messaggi distintivi e piano editoriale per l'azienda e i suoi vertici.</p></div>
+      <div class="svc"><b>02</b><h3>CEO e founder branding</h3><p>Il profilo di chi guida l'impresa, scritto nella sua voce a partire da interviste e idee.</p></div>
+      <div class="svc"><b>03</b><h3>Pagina aziendale</h3><p>Una linea editoriale riconoscibile per raccontare visione, competenze, persone e risultati.</p></div>
+      <div class="svc"><b>04</b><h3>Contenuti e thought leadership</h3><p>Post, articoli e newsletter LinkedIn che portano le idee dell'azienda nel dibattito del settore.</p></div>
+      <div class="svc"><b>05</b><h3>Employer branding</h3><p>Le persone dell'azienda diventano la sua voce, per attrarre talenti e rafforzare la reputazione.</p></div>
+      <div class="svc"><b>06</b><h3>LinkedIn Ads</h3><p>Campagne per far arrivare i contenuti migliori alle persone giuste e far crescere il pubblico.</p></div>
+      <div class="svc"><b>07</b><h3>Formazione LinkedIn</h3><p>Workshop su misura per manager e team che vogliono pubblicare in autonomia, con metodo.</p></div>
+      <div class="svc"><b>08</b><h3>Public speaking e comunicazione istituzionale</h3><p>Workshop, coaching per i vertici e media training per panel, audizioni e interviste. Una materia che Sara Noggler insegna alla ISTUD Business School.</p></div>
     </div>
   </div>
 </section>
@@ -552,6 +613,18 @@ footer a:hover { color: var(--paper); }
     <p class="kicker">Chi guida il lavoro</p>
     <h2>Pensiero strategico, <em>prima dei post.</em></h2>
     <div class="prose"><p>Ogni progetto LinkedIn è guidato da Sara Noggler, LinkedIn Top Voice sulla finanza digitale, che da dodici anni costruisce la reputazione di aziende e manager nella finanza, nella tecnologia e nell'innovazione. La squadra di Polyhedra cura scrittura, pubblicazione e analisi.</p></div>
+  </div>
+</section>
+
+<section class="guide">
+  <div class="wrap guide-grid">
+    <div>
+      <span class="soon">In arrivo</span>
+      <p class="kicker">Guida gratuita</p>
+      <h2>Il CEO su LinkedIn <em>in 30 minuti a settimana.</em></h2>
+      <p>Come chi guida un'azienda può costruire autorevolezza su LinkedIn con poco tempo e un metodo chiaro. Scrivici e te la mandiamo appena è pronta.</p>
+    </div>
+    <div><a href="#contatti" class="btn btn-light">Voglio riceverla</a></div>
   </div>
 </section>
 
